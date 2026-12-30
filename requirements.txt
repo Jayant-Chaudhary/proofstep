@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+# UNO Q (QRB2210, Cortex-A53) is ARMv8.0 without LSE atomics: mediapipe >=1.0 aarch64 wheels
+# crash with "compiled with lse enabled" (SIGILL). 0.10.18 is the last baseline-ARMv8 cp312 build.
+mediapipe==0.10.18
+numpy<2
+opencv-contrib-python==4.11.0.86
+opencv-contrib-python-headless==4.11.0.86
