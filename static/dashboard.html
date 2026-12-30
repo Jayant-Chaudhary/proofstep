@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProofStep Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="dash">
+<header>
+  <div><strong>ProofStep Executor V0</strong> <span id="expName"></span></div>
+  <div id="modeBadge" class="badge"></div>
+  <div id="statusBadge" class="badge">—</div>
+  <div id="conn" class="badge">disconnected</div>
+</header>
+<div id="banner" class="banner hidden"></div>
+<div class="layout">
+  <section class="feed">
+    <canvas id="feed" width="640" height="360"></canvas>
+    <div class="controls">
+      <button data-cmd="start" class="primary">Start</button>
+      <button data-cmd="pause">Pause</button>
+      <button data-cmd="resume">Resume</button>
+      <button data-cmd="reset">Reset</button>
+      <button data-cmd="recalibrate">Recalibrate</button>
+      <a class="button" href="/api/log" download="events.jsonl">Download log</a>
+      <label><input type="checkbox" id="soundChk" checked> beep</label>
+    </div>
+    <div id="message" class="muted"></div>
+  </section>
+  <section class="side">
+    <h3>Procedure</h3>
+    <div id="steps"></div>
+    <h3>Boxes</h3>
+    <table id="boxes"><thead><tr><th>Box</th><th>Zone</th><th>Visible</th><th>Held by</th><th>Action</th><th>Speed</th><th title="marker side length in camera pixels; keep ≥ 24">Marker px</th></tr></thead><tbody></tbody></table>
+    <h3>Hands</h3>
+    <div id="hands" class="muted"></div>
+    <h3>Performance</h3>
+    <div id="perf" class="perf"></div>
+  </section>
+</div>
+<section class="events">
+  <h3>Events</h3>
+  <div id="events"></div>
+</section>
+<script src="/static/dashboard.js?v=2"></script>
+</body>
+</html>
