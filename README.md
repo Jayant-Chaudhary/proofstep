@@ -1,4 +1,4 @@
-# ProofStep Executor V0 (Goa Buildathon · SIH26174)
+# ProofStep Executor V0 (Goa Buildathon)
 
 Phone camera → **Arduino UNO Q** (ArUco + MediaPipe Hands → OCTAR V0 → world state → validator)
 → dashboard on the laptop. All processing runs on the UNO Q; the laptop only monitors.
