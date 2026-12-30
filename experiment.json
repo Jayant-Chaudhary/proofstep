@@ -1,0 +1,33 @@
+{
+  "name": "Box Transfer Experiment",
+  "workspace": {
+    "units": "mm",
+    "auto_size": true,
+    "corner_marker_size_mm": 25,
+    "box_marker_size_mm": 25,
+    "corner_markers": {
+      "0": [0, 0],
+      "1": [470, 0],
+      "2": [470, 300],
+      "3": [0, 300]
+    },
+    "camera_height_mm": 700
+  },
+  "box": {"length_mm": 100, "width_mm": 60, "height_mm": 40},
+  "objects": [
+    {"id": "A", "marker_id": 10, "length_mm": 99, "width_mm": 60, "height_mm": 40},
+    {"id": "B", "marker_id": 11, "length_mm": 92, "width_mm": 92, "height_mm": 40},
+    {"id": "C", "marker_id": 12, "length_mm": 47, "width_mm": 47, "height_mm": 115}
+  ],
+  "zones": {
+    "source": [20, 20, 180, 280],
+    "zone_1": [300, 20, 450, 100],
+    "zone_2": [300, 110, 450, 190],
+    "zone_3": [300, 200, 450, 280]
+  },
+  "steps": [
+    {"id": 1, "object": "A", "destination": "zone_1", "depends_on": []},
+    {"id": 2, "object": "B", "destination": "zone_2", "depends_on": [1]},
+    {"id": 3, "object": "C", "destination": "zone_3", "depends_on": [1]}
+  ]
+}
