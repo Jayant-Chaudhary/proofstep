@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-*/
+
+# Runtime / machine-specific (regenerated on the board)
+logs/*
+!logs/.gitkeep
+certs/*
+!certs/.gitkeep
+models/*
+!models/.gitkeep
+
+# Local test helpers
+tools/hand_test.jpg
